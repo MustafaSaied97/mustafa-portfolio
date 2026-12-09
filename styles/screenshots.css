@@ -1,0 +1,268 @@
+/* Cezma — original website captures, presented in the portfolio's gallery frame. */
+.artwork-cezma {
+  background: radial-gradient(ellipse at 60% 40%, #315181, #172843 75%);
+}
+.cezma-preview {
+  position: absolute;
+  left: 6%;
+  right: 6%;
+  top: 18%;
+  background: #fff;
+  border: 1px solid #b7c9e244;
+  border-radius: 5px;
+  overflow: hidden;
+  box-shadow: 12px 25px 40px #0005;
+  transform: perspective(1100px) rotateY(-8deg) rotateX(4deg) rotateZ(-3deg);
+  transition: transform 0.7s;
+  will-change: translate;
+}
+.artwork-cezma:hover .cezma-preview {
+  transform: perspective(1100px) rotateY(-2deg) rotateX(1deg) rotateZ(-1deg);
+}
+.cezma-preview > img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.cezma-browser-bar {
+  height: 27px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  background: #e7edf6;
+  color: #61718b;
+  padding: 0 10px;
+}
+.cezma-browser-bar > span {
+  display: flex;
+  gap: 4px;
+}
+.cezma-browser-bar i {
+  height: 4px;
+  width: 4px;
+  border-radius: 50%;
+  background: #8c9bb0;
+}
+.cezma-browser-bar > b {
+  font-size: 8px;
+  font-weight: 400;
+  letter-spacing: 0.5px;
+}
+.cezma-browser-bar > small {
+  font-size: 5px;
+  letter-spacing: 0.8px;
+}
+.artwork-cezma .artwork-caption {
+  color: #a3b5d1;
+}
+.project-dialog.has-screenshots {
+  width: min(1120px, calc(100% - 32px));
+}
+.has-screenshots #project-intro {
+  max-width: 780px;
+}
+.screenshot-gallery {
+  margin: 30px 0 35px;
+  min-width: 0;
+}
+.screenshots-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 14px;
+}
+.screenshots-heading h3 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 500;
+}
+.screenshots-heading > span {
+  font-size: 10px;
+  letter-spacing: 1px;
+  color: #8d7b58;
+}
+.screenshot-figure {
+  margin: 0;
+  border: 1px solid #c9bfa9;
+  background: #fff;
+}
+.screenshot-figure > a {
+  display: block;
+  line-height: 0;
+  background: #f1f3f6;
+}
+.screenshot-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1.99;
+  object-fit: contain;
+}
+.screenshot-figure figcaption {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  background: #e4dbc8;
+  padding: 12px 16px;
+  font-size: 14px;
+  color: #574e3f;
+}
+.screenshot-figure figcaption > span:last-child {
+  font-size: 12px;
+  color: #897b62;
+  white-space: nowrap;
+}
+.screenshot-thumbnails {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 15px;
+}
+.screenshot-thumbnails button {
+  padding: 6px;
+  border: 1px solid #c9bfa9;
+  background: #e8dfce;
+  text-align: left;
+  min-width: 0;
+  transition:
+    border-color 0.2s,
+    background 0.2s;
+}
+.screenshot-thumbnails button:hover {
+  border-color: #a08241;
+}
+.screenshot-thumbnails button.selected {
+  border-color: #a08241;
+  background: #d9caab;
+  box-shadow: inset 0 0 0 1px #a08241;
+}
+.screenshot-thumbnails img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1.99;
+  object-fit: contain;
+  display: block;
+  background: white;
+}
+.screenshot-thumbnails span {
+  display: block;
+  font-size: 12px;
+  line-height: 1.5;
+  color: #625644;
+  padding: 8px 3px 3px;
+}
+.screenshot-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-top: 16px;
+}
+.screenshot-controls button,
+.screenshot-controls a {
+  font-size: 14px;
+  padding: 7px 0;
+  border-bottom: 1px solid #b2a284;
+  color: #665335;
+}
+.screenshot-controls a > span {
+  color: #a5843b;
+  margin-left: 10px;
+}
+.screenshot-controls button:hover,
+.screenshot-controls a:hover {
+  color: #273244;
+  border-color: #273244;
+}
+.motion-off .cezma-preview {
+  translate: none !important;
+}
+@media (max-width: 800px) {
+  .cezma-preview {
+    left: 5%;
+    right: 5%;
+    top: 20%;
+  }
+  .screenshots-heading > span {
+    font-size: 9px;
+  }
+  .screenshot-thumbnails {
+    gap: 8px;
+  }
+  .screenshot-thumbnails span {
+    font-size: 11px;
+  }
+}
+@media (max-width: 600px) {
+  .cezma-preview {
+    top: 21%;
+    left: 4%;
+    right: 4%;
+  }
+  .cezma-browser-bar {
+    height: 24px;
+  }
+  .cezma-browser-bar > b {
+    font-size: 7px;
+  }
+  .cezma-browser-bar > small {
+    font-size: 4px;
+  }
+  .project-dialog.has-screenshots {
+    width: calc(100% - 20px);
+    padding: 38px 18px 25px;
+  }
+  .screenshots-heading {
+    display: block;
+  }
+  .screenshots-heading > span {
+    display: block;
+    margin-top: 7px;
+    font-size: 9px;
+  }
+  .screenshot-thumbnails {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+  .screenshot-thumbnails span {
+    font-size: 12px;
+  }
+  .screenshot-figure figcaption {
+    font-size: 12px;
+    padding: 10px 12px;
+  }
+  .screenshot-controls {
+    gap: 14px;
+  }
+  .screenshot-controls button,
+  .screenshot-controls a {
+    font-size: 12px;
+  }
+}
+/* YouLearnt — original platform captures. */
+.artwork-youlearnt {
+  background: radial-gradient(ellipse at 60% 40%, #4b6395, #26395d 75%);
+}
+.artwork-youlearnt .artwork-caption {
+  color: #b5c4df;
+}
+.artwork-youlearnt .view-project {
+  color: #eee4d2;
+}
+.artwork-youlearnt .view-project b {
+  color: var(--gold);
+  border-color: #d4be8b60;
+}
+
+.artwork-astc-demo {
+  background: radial-gradient(ellipse at 60% 40%, #4b5080, #242638 75%);
+}
+.artwork-astc-demo .artwork-caption {
+  color: #c4c7e3;
+}
+.artwork-astc-demo .cezma-preview {
+  width: 92%;
+  max-width: 1050px;
+}

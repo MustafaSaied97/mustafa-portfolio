@@ -1,0 +1,345 @@
+.story {
+  position: relative;
+  height: 460svh;
+  isolation: isolate;
+}
+.story-stage {
+  height: 100svh;
+  min-height: 660px;
+  position: sticky;
+  top: 0;
+  overflow: clip;
+  background: radial-gradient(ellipse at 70% 50%, #1c3260, #0b1430 70%);
+}
+#world {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  opacity: 0;
+  transition: opacity 1.2s;
+  touch-action: pan-y;
+}
+.webgl-ready #world {
+  opacity: 1;
+}
+.webgl-ready .scene-fallback {
+  opacity: 0;
+}
+.scene-fallback {
+  position: absolute;
+  left: 50%;
+  right: 0;
+  top: 10%;
+  bottom: 10%;
+  transition: opacity 1s;
+}
+.fallback-orbit {
+  width: 370px;
+  height: 260px;
+  border: 45px solid #bf914c;
+  position: absolute;
+  left: 20%;
+  top: 30%;
+  border-radius: 50%;
+  transform: rotate(-50deg);
+  box-shadow:
+    inset 10px 10px 20px #f4d797aa,
+    10px 10px 20px #0008;
+}
+.fallback-orbit.second {
+  transform: rotate(45deg);
+  border-color: #4775b0;
+  left: 15%;
+  top: 25%;
+  mix-blend-mode: screen;
+}
+.fallback-star {
+  position: absolute;
+  font-size: 100px;
+  left: 50%;
+  top: 30%;
+  color: var(--gold);
+}
+.scene-vignette {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  background:
+    linear-gradient(90deg, #0b1430c4, transparent 55%),
+    linear-gradient(0deg, #0b143066, transparent 20%);
+}
+.story-top {
+  position: absolute;
+  z-index: 5;
+  top: 139px;
+  left: 7%;
+  right: 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #9da9bf;
+  font-size: 10px;
+  letter-spacing: 1.6px;
+}
+.story-top b {
+  color: var(--gold);
+  font-weight: 400;
+  margin-inline: 8px;
+}
+.story-top a {
+  font-size: 12px;
+  letter-spacing: 0;
+  color: #c5cbd6;
+}
+.story-top a span {
+  margin-left: 20px;
+  color: var(--gold);
+  font-size: 18px;
+}
+.story-content {
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  pointer-events: none;
+}
+.story-panel {
+  position: absolute;
+  left: 8%;
+  top: 52%;
+  width: 48%;
+  max-width: 760px;
+  transform: translateY(-50%);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  will-change: transform, opacity;
+}
+.story-panel.active {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+.eyebrow,
+.small-label {
+  font-size: 11px;
+  line-height: 1.7;
+  letter-spacing: 1.8px;
+  font-weight: 400;
+}
+.eyebrow {
+  color: #ddc17e;
+}
+.story-panel h1 {
+  font-family: var(--serif);
+  font-size: clamp(100px, 12.6vw, 192px);
+  font-weight: 400;
+  line-height: 0.79;
+  letter-spacing: -7px;
+  margin: 36px 0 30px;
+}
+.story-panel h1 em {
+  color: var(--gold);
+  font-weight: 400;
+}
+.story-panel > p {
+  font-size: 18px;
+  line-height: 1.8;
+  color: #b7c1d4;
+  max-width: 460px;
+  margin: 28px 0 0;
+}
+.hero-description {
+  font-size: 18px !important;
+  margin-top: 38px !important;
+}
+.intro-foot {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  margin-top: 40px;
+}
+.signature {
+  font-family: var(--serif);
+  font-size: 34px;
+  font-style: italic;
+  line-height: 1;
+  transform: rotate(-7deg);
+  display: inline-block;
+  color: var(--gold);
+}
+.tiny-note {
+  font-size: 8px;
+  letter-spacing: 1.4px;
+  line-height: 1.7;
+  border-left: 1px solid #8b96b94d;
+  padding-left: 20px;
+  color: #8998b3;
+}
+.story-panel h2 {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: clamp(58px, 6.4vw, 96px);
+  line-height: 1;
+  letter-spacing: -2.5px;
+  margin: 28px 0;
+}
+.story-panel h2 em {
+  font-weight: 400;
+  color: var(--gold);
+}
+.origin-panel {
+  left: 53%;
+  width: 43%;
+}
+.origin-panel h2 {
+  font-size: clamp(54px, 5.8vw, 88px);
+}
+.craft-panel h2 {
+  font-size: clamp(72px, 8vw, 120px);
+}
+.story-meta {
+  display: block;
+  font-size: 10px;
+  letter-spacing: 1px;
+  margin-top: 30px;
+  color: #91a2c3;
+}
+.story-tags {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 25px;
+}
+.story-tags span {
+  font-size: 12px;
+  color: #c5cfe2;
+  border: 1px solid #b5c5df3a;
+  border-radius: 20px;
+  padding: 6px 14px;
+}
+.text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 35px;
+  font-size: 14px;
+  padding: 10px 0;
+  border-bottom: 1px solid #c1ae7f7a;
+}
+.text-link > span {
+  font-size: 21px;
+  color: var(--gold);
+}
+.text-link:hover {
+  color: var(--gold);
+}
+.craft-panel .text-link {
+  margin-top: 25px;
+}
+.sculpture-note {
+  position: absolute;
+  left: 71%;
+  top: 80%;
+  z-index: 3;
+  color: #c5bfab;
+  font-size: 9px;
+  letter-spacing: 1.5px;
+  pointer-events: none;
+  white-space: nowrap;
+}
+.sculpture-note small {
+  display: block;
+  font-size: 10px;
+  letter-spacing: 0;
+  color: #7588a8;
+  margin-top: 4px;
+}
+.note-line {
+  display: block;
+  position: absolute;
+  top: 8px;
+  left: -82px;
+  width: 62px;
+  height: 1px;
+  background: #b29b625c;
+}
+.note-line:before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: -3px;
+  width: 5px;
+  height: 5px;
+  border: 1px solid var(--gold);
+  border-radius: 50%;
+}
+.story-bottom {
+  position: absolute;
+  inset: auto 7% 30px;
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  z-index: 5;
+  gap: 30px;
+}
+.scroll-cue {
+  font-size: 9px;
+  letter-spacing: 1.6px;
+  color: #99a7bf;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+.scroll-line {
+  height: 45px;
+  width: 1px;
+  background: #71829f55;
+  position: relative;
+  overflow: hidden;
+}
+.scroll-line:after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: var(--gold);
+  animation: scroll-cue 2s ease-in-out infinite;
+  transform-origin: top;
+}
+.chapter-track {
+  display: flex;
+  gap: 24px;
+  margin-left: auto;
+}
+.chapter-track button {
+  padding: 10px 0;
+  color: #7687a6;
+  font-size: 10px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.chapter-track i {
+  width: 17px;
+  height: 1px;
+  background: #657796;
+  transition:
+    width 0.4s,
+    background 0.4s;
+}
+.chapter-track button[aria-current='step'] {
+  color: #e3c889;
+}
+.chapter-track button[aria-current='step'] i {
+  width: 38px;
+  background: var(--gold);
+}
+.story-position {
+  font-size: 9px;
+  letter-spacing: 1px;
+  color: #798cab;
+  min-width: 70px;
+  text-align: right;
+}

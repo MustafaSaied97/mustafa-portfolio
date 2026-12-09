@@ -1,0 +1,51 @@
+.manifesto {
+  background: var(--cream);
+  color: #273244;
+  padding: 100px 0 75px;
+  position: relative;
+}
+.manifesto .small-label {
+  color: #706d61;
+}
+.manifesto-copy {
+  font-family: var(--serif);
+  font-size: clamp(56px, 7.4vw, 112px);
+  line-height: 0.98;
+  letter-spacing: -3.8px;
+  margin: 50px 0 50px;
+  max-width: 1000px;
+}
+.manifesto-copy em {
+  color: #41609c;
+}
+.manifesto-copy > span {
+  color: #726347;
+}
+.manifesto-bottom {
+  display: flex;
+  align-items: center;
+  gap: 55px;
+  border-top: 1px solid #27324425;
+  padding-top: 35px;
+}
+.asterisk {
+  font-size: 70px;
+  line-height: 1;
+  color: #b58b3b;
+}
+.manifesto-bottom > p {
+  font-size: 16px;
+  color: #6a6c6c;
+  max-width: 490px;
+  line-height: 1.8;
+  margin: 0;
+}
+.manifesto-bottom .text-link {
+  margin-left: auto;
+  white-space: nowrap;
+  color: #273244;
+  border-color: #27324455;
+}
+.manifesto-bottom .text-link span {
+  color: #a57f36;
+}

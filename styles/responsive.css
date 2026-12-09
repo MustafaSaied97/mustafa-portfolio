@@ -1,0 +1,1519 @@
+@media (min-width: 1600px) {
+  .story-panel h1 {
+    font-size: 195px;
+  }
+  .story-panel {
+    left: max(8%, calc((100% - 1260px) / 2));
+  }
+  .origin-panel {
+    left: 54%;
+  }
+}
+@media (max-width: 1100px) {
+  .header {
+    gap: 22px;
+  }
+  .header-caption {
+    display: none;
+  }
+  .nav {
+    gap: 28px;
+  }
+  .nav-tools {
+    margin-left: 15px;
+  }
+  .story-top {
+    font-size: 9px;
+  }
+  .story-panel h1 {
+    font-size: 14vw;
+    letter-spacing: -5px;
+  }
+  .story-panel .eyebrow {
+    font-size: 9px;
+    letter-spacing: 1.2px;
+  }
+  .origin-panel h2 {
+    font-size: 6.4vw;
+  }
+  .story-panel > p {
+    font-size: 16px;
+    max-width: 360px;
+  }
+  .intro-foot {
+    gap: 24px;
+  }
+  .signature {
+    font-size: 30px;
+  }
+  .tiny-note {
+    font-size: 7px;
+  }
+  .story-bottom {
+    gap: 20px;
+  }
+  .chapter-track {
+    gap: 18px;
+  }
+  .chapter-track button {
+    font-size: 9px;
+  }
+  .sculpture-note {
+    left: 70%;
+    font-size: 7px;
+  }
+  .sculpture-note small {
+    font-size: 8px;
+  }
+  .manifesto-bottom {
+    gap: 30px;
+  }
+  .manifesto-bottom > p {
+    max-width: 430px;
+  }
+  .manifesto-bottom .text-link {
+    font-size: 12px;
+    gap: 20px;
+  }
+  .gallery {
+    gap: 50px 30px;
+  }
+  .artwork-one {
+    height: 480px;
+  }
+  .erp-art {
+    left: 14%;
+    right: 8%;
+    top: 11%;
+    bottom: 13%;
+  }
+  .erp-body {
+    padding: 20px;
+  }
+  .erp-title {
+    font-size: 18px;
+  }
+  .mini-metrics {
+    gap: 8px;
+    margin-top: 15px;
+  }
+  .mini-metrics > div {
+    padding: 10px;
+  }
+  .mini-metrics strong {
+    font-size: 15px;
+  }
+  .activity-chart svg {
+    height: 90px;
+  }
+  .artwork {
+    height: 400px;
+  }
+  .artwork-one {
+    height: 480px;
+  }
+  .artwork-market {
+    height: 420px;
+  }
+  .project-info h3 {
+    font-size: 33px;
+  }
+  .project-offset {
+    margin-top: 90px;
+  }
+  .property-card {
+    padding: 22px;
+  }
+  .property-card h4 {
+    font-size: 42px;
+  }
+  .view-project {
+    font-size: 10px;
+    gap: 12px;
+  }
+  .artwork-caption {
+    font-size: 6px;
+    letter-spacing: 1px;
+    left: 18px;
+    bottom: 22px;
+  }
+  .view-project b {
+    width: 30px;
+    height: 30px;
+  }
+  .commerce-head h4 {
+    font-size: 36px;
+  }
+  .vase-one {
+    left: 0;
+    width: 70px;
+    height: 95px;
+  }
+  .vase-two {
+    left: 50px;
+    width: 60px;
+    height: 78px;
+  }
+  .commerce-product {
+    top: 35%;
+  }
+  .corporate-preview h4 {
+    font-size: 53px;
+  }
+  .learning-head h4 {
+    font-size: 35px;
+  }
+  .learning-shapes {
+    scale: 0.85;
+    transform-origin: bottom right;
+    bottom: 25px;
+    right: 5px;
+  }
+  .about-intro {
+    gap: 50px;
+  }
+  .journey {
+    gap: 40px;
+  }
+  .experience summary {
+    grid-template-columns: 100px 1fr 20px;
+    gap: 15px;
+  }
+  .experience > p {
+    margin-left: 115px;
+  }
+  .experience-date {
+    font-size: 9px;
+  }
+  .toolkit {
+    gap: 30px;
+  }
+  .tool-group p {
+    font-size: 13px;
+  }
+  .palette-heading h2 {
+    font-size: 75px;
+  }
+  .builder-art {
+    inset: 12% 14% 16%;
+  }
+  .contact-section h2 {
+    font-size: 12vw;
+  }
+}
+@media (max-width: 800px) {
+  .header {
+    height: 90px;
+    padding-inline: 6%;
+  }
+  .wordmark {
+    font-size: 46px;
+  }
+  .nav {
+    gap: 20px;
+    font-size: 12px;
+  }
+  .motion-text {
+    display: none;
+  }
+  .motion-switch {
+    padding: 8px;
+  }
+  .nav-tools {
+    margin-left: 5px;
+  }
+  .story-stage {
+    min-height: 620px;
+  }
+  .story-top {
+    top: 116px;
+    left: 6%;
+    right: 6%;
+    font-size: 7px;
+    letter-spacing: 1px;
+  }
+  .story-top a {
+    font-size: 10px;
+  }
+  .story-panel {
+    left: 7%;
+    top: 53%;
+    width: 48%;
+  }
+  .story-panel h1 {
+    font-size: 14.8vw;
+    letter-spacing: -4px;
+    margin-top: 28px;
+  }
+  .story-panel .eyebrow {
+    font-size: 7px;
+    letter-spacing: 0.8px;
+  }
+  .story-panel > p {
+    font-size: 15px;
+    max-width: 310px;
+    line-height: 1.8;
+  }
+  .origin-panel {
+    left: 53%;
+    width: 43%;
+  }
+  .origin-panel h2 {
+    font-size: 7.2vw;
+    letter-spacing: -1.4px;
+  }
+  .craft-panel h2 {
+    font-size: 9vw;
+    letter-spacing: -1.7px;
+  }
+  .intro-foot {
+    margin-top: 30px;
+    display: block;
+  }
+  .intro-foot .tiny-note {
+    display: none;
+  }
+  .signature {
+    font-size: 29px;
+  }
+  .story-meta {
+    font-size: 8px;
+    letter-spacing: 0.5px;
+  }
+  .story-tags {
+    gap: 6px;
+  }
+  .story-tags span {
+    font-size: 10px;
+    padding: 4px 9px;
+  }
+  .chapter-track {
+    gap: 15px;
+  }
+  .chapter-track button {
+    font-size: 8px;
+    gap: 7px;
+  }
+  .chapter-track i {
+    width: 10px;
+  }
+  .chapter-track button[aria-current='step'] i {
+    width: 22px;
+  }
+  .story-bottom {
+    inset: auto 6% 24px;
+    gap: 16px;
+  }
+  .story-position {
+    display: none;
+  }
+  .scroll-cue {
+    font-size: 7px;
+    letter-spacing: 1px;
+  }
+  .scroll-line {
+    height: 32px;
+  }
+  .sculpture-note {
+    top: 79%;
+    left: 67%;
+    font-size: 6px;
+    letter-spacing: 0.8px;
+  }
+  .sculpture-note small {
+    font-size: 7px;
+  }
+  .note-line {
+    left: -44px;
+    width: 30px;
+  }
+  .shell {
+    padding-inline: 6%;
+  }
+  .manifesto {
+    padding-block: 75px 55px;
+  }
+  .manifesto-copy {
+    font-size: 8.5vw;
+    margin-block: 35px;
+    letter-spacing: -2.5px;
+  }
+  .manifesto-bottom {
+    flex-wrap: wrap;
+    gap: 25px;
+  }
+  .asterisk {
+    font-size: 50px;
+  }
+  .manifesto-bottom > p {
+    max-width: calc(100% - 80px);
+  }
+  .manifesto-bottom .text-link {
+    margin-left: 75px;
+    font-size: 14px;
+  }
+  .work-section {
+    padding-block: 75px;
+  }
+  .section-heading h2 {
+    font-size: 68px;
+  }
+  .section-heading > p {
+    font-size: 14px;
+  }
+  .section-heading .small-label {
+    font-size: 9px;
+  }
+  .gallery {
+    gap: 45px 25px;
+  }
+  .artwork {
+    height: 330px;
+  }
+  .artwork-one {
+    height: 400px;
+  }
+  .artwork-market {
+    height: 350px;
+  }
+  .erp-art {
+    left: 11%;
+    right: 7%;
+    top: 11%;
+    bottom: 14%;
+  }
+  .erp-frame {
+    grid-template-columns: 90px 1fr;
+  }
+  .erp-frame aside {
+    padding: 16px 8px;
+  }
+  .erp-frame aside > b {
+    font-size: 18px;
+    margin-bottom: 15px;
+  }
+  .erp-frame aside > span {
+    font-size: 6px;
+    padding: 6px 8px;
+  }
+  .erp-frame aside > small {
+    font-size: 4px;
+    left: 15px;
+  }
+  .erp-body {
+    padding: 18px;
+  }
+  .erp-title {
+    font-size: 16px;
+  }
+  .erp-title > b {
+    height: 24px;
+    width: 24px;
+    font-size: 7px;
+  }
+  .mini-metrics {
+    gap: 7px;
+    margin-top: 13px;
+  }
+  .mini-metrics > div {
+    padding: 9px;
+  }
+  .mini-metrics strong {
+    font-size: 13px;
+  }
+  .mini-metrics small {
+    font-size: 6px;
+  }
+  .activity-chart {
+    margin-top: 12px;
+    padding: 10px 12px 5px;
+  }
+  .activity-chart svg {
+    height: 70px;
+  }
+  .mini-activity {
+    margin-top: 9px;
+    font-size: 5px;
+  }
+  .mini-activity > span {
+    padding: 5px 0;
+  }
+  .mini-activity b {
+    font-size: 4px;
+  }
+  .project-info {
+    gap: 25px;
+  }
+  .project-info h3 {
+    font-size: 32px;
+  }
+  .project-info p {
+    font-size: 16px;
+  }
+  .project-stack {
+    font-size: 10px;
+  }
+  .project-type {
+    font-size: 8px;
+    letter-spacing: 0.9px;
+  }
+  .project-offset {
+    margin-top: 70px;
+  }
+  .property-card {
+    padding: 17px;
+    top: 12%;
+  }
+  .property-logo {
+    font-size: 16px;
+  }
+  .property-logo b {
+    font-size: 16px;
+  }
+  .property-card h4 {
+    font-size: 34px;
+    margin: 20px 0;
+  }
+  .property-search {
+    font-size: 6px;
+    padding: 8px;
+  }
+  .property-chips > span {
+    font-size: 5px;
+    padding: 3px 5px;
+  }
+  .price-tag {
+    font-size: 7px;
+    padding: 5px 8px;
+  }
+  .artwork-caption {
+    font-size: 5px;
+    letter-spacing: 0.6px;
+    left: 12px;
+    bottom: 14px;
+  }
+  .view-project {
+    bottom: 10px;
+    right: 12px;
+    font-size: 8px;
+    gap: 8px;
+  }
+  .view-project b {
+    height: 26px;
+    width: 26px;
+    font-size: 18px;
+  }
+  .commerce-nav {
+    padding: 12px;
+  }
+  .commerce-nav > b {
+    font-size: 22px;
+  }
+  .commerce-nav > span {
+    display: none;
+  }
+  .commerce-head {
+    padding: 17px;
+  }
+  .commerce-head h4 {
+    font-size: 32px;
+  }
+  .commerce-product {
+    top: 40%;
+    right: 4%;
+    scale: 0.85;
+    transform-origin: top right;
+  }
+  .commerce-bottom {
+    padding: 9px 12px;
+    font-size: 4px;
+  }
+  .corporate-nav {
+    padding: 14px;
+  }
+  .corporate-nav b {
+    font-size: 12px;
+  }
+  .corporate-nav > span {
+    font-size: 5px;
+  }
+  .corporate-preview h4 {
+    font-size: 45px;
+    margin: 25px 15px;
+  }
+  .corporate-sun {
+    width: 140px;
+    height: 140px;
+    right: -50px;
+  }
+  .corporate-sub {
+    left: 15px;
+    font-size: 4px;
+  }
+  .learning-nav {
+    padding: 14px;
+  }
+  .learning-nav b {
+    font-size: 12px;
+  }
+  .learning-nav > span {
+    font-size: 5px;
+  }
+  .learning-head {
+    padding: 17px;
+  }
+  .learning-head h4 {
+    font-size: 30px;
+  }
+  .learning-shapes {
+    scale: 0.68;
+    bottom: 22px;
+    right: 3px;
+  }
+  .learning-label {
+    left: 17px;
+    font-size: 4px;
+  }
+  .builder-art {
+    inset: 12% 10% 16%;
+  }
+  .builder-page {
+    padding: 23px 25px;
+  }
+  .builder-page h4 {
+    font-size: 40px;
+  }
+  .builder-blocks {
+    scale: 0.8;
+    transform-origin: bottom right;
+    right: 18px;
+  }
+  .builder-float {
+    right: -25px;
+    padding: 13px 20px;
+    font-size: 25px;
+  }
+  .builder-float > span {
+    font-size: 6px;
+  }
+  .about-section {
+    padding-block: 75px 55px;
+  }
+  .about-intro {
+    gap: 35px;
+  }
+  .about-intro h2 {
+    font-size: 53px;
+    letter-spacing: -1.8px;
+  }
+  .about-copy {
+    padding-top: 15px;
+  }
+  .journey {
+    grid-template-columns: 1fr 1.65fr;
+    gap: 30px;
+    margin-top: 60px;
+    padding-top: 40px;
+  }
+  .journey-title > p {
+    font-size: 38px;
+  }
+  .journey-title .small-label {
+    font-size: 8px;
+  }
+  .experience summary {
+    grid-template-columns: 90px 1fr 18px;
+    gap: 10px;
+  }
+  .experience summary strong {
+    font-size: 29px;
+  }
+  .experience summary small {
+    font-size: 10px;
+  }
+  .experience > p {
+    margin-left: 100px;
+    font-size: 14px;
+  }
+  .experience-date {
+    font-size: 8px;
+  }
+  .education p > small {
+    font-size: 9px;
+  }
+  .toolkit {
+    gap: 20px;
+    margin-top: 45px;
+  }
+  .palette-section {
+    padding-block: 65px;
+  }
+  .palette-heading h2 {
+    font-size: 68px;
+  }
+  .tool-group h3 {
+    font-size: 26px;
+  }
+  .tool-group p {
+    font-size: 12px;
+  }
+  .palette-heading > p {
+    font-size: 14px;
+  }
+  .palette-heading .small-label {
+    font-size: 9px;
+  }
+  .contact-section {
+    padding-block: 65px 50px;
+  }
+  .contact-top .small-label {
+    font-size: 9px;
+  }
+  .contact-section h2 {
+    letter-spacing: -3.5px;
+    margin-block: 45px 35px;
+  }
+  .email {
+    font-size: 21px;
+  }
+  .contact-links {
+    gap: 25px;
+  }
+  .contact-signoff {
+    margin-top: 65px;
+  }
+  .footer {
+    font-size: 9px;
+  }
+  .footer > span:nth-child(2) {
+    display: none;
+  }
+}
+@media (max-width: 600px) {
+  .header {
+    height: 80px;
+  }
+  .wordmark {
+    font-size: 42px;
+    gap: 9px;
+  }
+  .wordmark > span {
+    font-size: 17px;
+  }
+  .header-caption {
+    display: block;
+    font-size: 7px;
+    letter-spacing: 1.1px;
+    line-height: 1.7;
+  }
+  .nav {
+    display: none;
+  }
+  .nav-tools {
+    margin-left: auto;
+    gap: 18px;
+  }
+  .motion-switch {
+    padding: 8px 0;
+  }
+  .menu-toggle {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 10px 0 10px 8px;
+  }
+  .menu-toggle > i {
+    width: 23px;
+    height: 1px;
+    background: #d1cabc;
+    transition: transform 0.3s;
+  }
+  .menu-toggle[aria-expanded='true'] > i:first-child {
+    transform: translateY(3.5px) rotate(45deg);
+  }
+  .menu-toggle[aria-expanded='true'] > i:last-child {
+    transform: translateY(-3.5px) rotate(-45deg);
+  }
+  .mobile-nav:not([hidden]) {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 80px;
+    left: 0;
+    right: 0;
+    z-index: 19;
+    background: #152441;
+    padding: 17px 6% 25px;
+    border-bottom: 1px solid #9bacc333;
+  }
+  .mobile-nav > a {
+    padding: 14px 0;
+    border-bottom: 1px solid var(--line);
+    font-family: var(--serif);
+    font-size: 30px;
+  }
+  .story {
+    height: 440svh;
+  }
+  .story-stage {
+    height: 100svh;
+    min-height: 650px;
+  }
+  .story-top {
+    top: 99px;
+    font-size: 6px;
+    letter-spacing: 0.4px;
+    align-items: center;
+  }
+  .story-top b {
+    margin-inline: 3px;
+  }
+  .story-top a {
+    font-size: 9px;
+  }
+  .story-top a span {
+    font-size: 14px;
+    margin-left: 6px;
+  }
+  .story-panel,
+  .origin-panel {
+    left: 7%;
+    width: 86%;
+    top: 19%;
+    max-width: none;
+    transform: none;
+  }
+  .story-panel h1 {
+    font-size: clamp(84px, 23vw, 125px);
+    letter-spacing: -4px;
+    line-height: 0.78;
+    margin: 23px 0;
+  }
+  .story-panel .eyebrow {
+    font-size: 7px;
+    letter-spacing: 0.8px;
+  }
+  .story-panel > p {
+    font-size: 15px;
+    line-height: 1.7;
+    max-width: 100%;
+    margin-top: 20px;
+  }
+  .hero-description {
+    font-size: 15px !important;
+    margin-top: 23px !important;
+  }
+  .intro-foot {
+    margin-top: 25px;
+  }
+  .signature {
+    font-size: 28px;
+  }
+  .origin-panel {
+    top: 20%;
+  }
+  .origin-panel h2 {
+    font-size: clamp(43px, 11.7vw, 64px);
+    letter-spacing: -1.5px;
+    margin: 22px 0;
+  }
+  .origin-panel > p {
+    font-size: 15px;
+    max-width: 320px;
+  }
+  .craft-panel {
+    top: 19%;
+  }
+  .craft-panel h2 {
+    font-size: clamp(58px, 16vw, 85px);
+    letter-spacing: -2px;
+    margin: 20px 0;
+  }
+  .craft-panel > p {
+    font-size: 15px;
+    line-height: 1.7;
+    max-width: 320px;
+  }
+  .story-tags {
+    margin-top: 15px;
+    gap: 5px;
+  }
+  .story-tags span {
+    font-size: 9px;
+    padding: 4px 8px;
+  }
+  .craft-panel .text-link {
+    margin-top: 10px;
+    font-size: 12px;
+    padding-bottom: 5px;
+  }
+  .story-meta {
+    margin-top: 19px;
+    font-size: 8px;
+  }
+  .scene-vignette {
+    background: linear-gradient(#0b143055, transparent 55%);
+  }
+  .sculpture-note {
+    left: auto;
+    right: 6%;
+    top: auto;
+    bottom: 104px;
+    font-size: 6px;
+    letter-spacing: 0.7px;
+  }
+  .sculpture-note small {
+    font-size: 7px;
+  }
+  .note-line {
+    left: -38px;
+    width: 26px;
+    top: 6px;
+  }
+  .story-bottom {
+    left: 6%;
+    right: 6%;
+    bottom: 23px;
+    flex-wrap: wrap;
+    gap: 15px;
+    align-items: center;
+  }
+  .scroll-cue {
+    font-size: 7px;
+    letter-spacing: 0.8px;
+    gap: 8px;
+    flex-basis: 100%;
+  }
+  .scroll-line {
+    height: 20px;
+  }
+  .chapter-track {
+    margin-left: 0;
+    justify-content: space-between;
+    width: 100%;
+    gap: 12px;
+  }
+  .chapter-track button {
+    font-size: 9px;
+  }
+  .chapter-track i {
+    width: 15px;
+  }
+  .chapter-track button[aria-current='step'] i {
+    width: 27px;
+  }
+  .chapter-track button > span {
+    white-space: nowrap;
+  }
+  .story-position {
+    display: none;
+  }
+  .manifesto {
+    padding-block: 60px 45px;
+  }
+  .small-label {
+    font-size: 9px;
+    letter-spacing: 1.2px;
+  }
+  .manifesto-copy {
+    font-size: clamp(45px, 12.2vw, 65px);
+    line-height: 0.99;
+    letter-spacing: -1.8px;
+    margin: 30px 0 35px;
+  }
+  .manifesto-bottom {
+    gap: 22px;
+    padding-top: 25px;
+  }
+  .manifesto-bottom > p {
+    max-width: 100%;
+    font-size: 16px;
+  }
+  .asterisk {
+    font-size: 43px;
+  }
+  .manifesto-bottom .text-link {
+    margin-left: auto;
+    white-space: normal;
+    font-size: 13px;
+    gap: 20px;
+  }
+  .work-section {
+    padding-block: 60px;
+  }
+  .section-heading {
+    display: block;
+    margin-bottom: 25px;
+  }
+  .section-heading h2 {
+    font-size: 65px;
+    letter-spacing: -2px;
+    margin-top: 17px;
+  }
+  .section-heading sup {
+    margin-left: 12px;
+    font-size: 9px;
+  }
+  .section-heading > p {
+    font-size: 15px;
+    margin-top: 22px;
+  }
+  .section-heading > p br {
+    display: none;
+  }
+  .work-filter {
+    gap: 22px;
+    margin-bottom: 30px;
+    padding-bottom: 15px;
+  }
+  .work-filter button {
+    font-size: 13px;
+  }
+  .work-count {
+    font-size: 10px;
+  }
+  .gallery {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  .project-wide {
+    grid-column: auto;
+  }
+  .project-offset {
+    margin-top: 0;
+  }
+  .artwork,
+  .artwork-one,
+  .artwork-market {
+    height: 350px;
+  }
+  .artwork-one {
+    height: 300px;
+  }
+  .erp-art {
+    left: 7%;
+    right: 5%;
+    top: 13%;
+    bottom: 16%;
+  }
+  .mini-window-bar {
+    height: 20px;
+    padding: 0 9px;
+    gap: 3px;
+  }
+  .mini-window-bar i {
+    width: 3px;
+    height: 3px;
+  }
+  .mini-window-bar > span {
+    font-size: 4px;
+  }
+  .erp-frame {
+    grid-template-columns: 68px 1fr;
+    height: calc(100% - 20px);
+  }
+  .erp-frame aside {
+    padding: 12px 6px;
+  }
+  .erp-frame aside > b {
+    font-size: 14px;
+    margin-bottom: 12px;
+  }
+  .erp-frame aside > b span {
+    font-size: 10px;
+  }
+  .erp-frame aside > span {
+    font-size: 5px;
+    padding: 5px;
+    margin-bottom: 3px;
+  }
+  .erp-frame aside > small {
+    font-size: 3px;
+    left: 11px;
+    bottom: 12px;
+    letter-spacing: 0.5px;
+  }
+  .erp-body {
+    padding: 12px 10px;
+  }
+  .erp-title {
+    font-size: 12px;
+  }
+  .erp-title > b {
+    height: 18px;
+    width: 18px;
+    font-size: 5px;
+  }
+  .mini-metrics {
+    gap: 5px;
+    margin-top: 10px;
+  }
+  .mini-metrics > div {
+    padding: 7px 6px;
+  }
+  .mini-metrics small {
+    font-size: 4px;
+  }
+  .mini-metrics strong {
+    font-size: 9px;
+    margin-top: 3px;
+  }
+  .activity-chart {
+    margin-top: 8px;
+    padding: 7px 8px 0;
+  }
+  .activity-chart > span {
+    font-size: 5px;
+  }
+  .activity-chart small {
+    font-size: 4px;
+  }
+  .activity-chart svg {
+    height: 43px;
+    margin-top: 7px;
+  }
+  .mini-activity {
+    margin-top: 5px;
+    font-size: 4px;
+  }
+  .mini-activity > span {
+    padding: 4px 0;
+  }
+  .mini-activity b {
+    font-size: 3px;
+  }
+  .artwork-watermark {
+    font-size: 180px;
+    letter-spacing: -10px;
+    left: -10px;
+  }
+  .project-info,
+  .project:not(.project-wide) .project-info {
+    display: block;
+    padding-top: 23px;
+  }
+  .project-info h3 {
+    font-size: 37px;
+    line-height: 1;
+    margin-top: 13px;
+    letter-spacing: -0.5px;
+  }
+  .project-info h3 br {
+    display: initial !important;
+  }
+  .project-info p {
+    margin-top: 20px;
+    font-size: 16px;
+  }
+  .project-stack {
+    font-size: 11px;
+  }
+  .project-type {
+    font-size: 9px;
+    letter-spacing: 1px;
+  }
+  .property-card {
+    width: 63%;
+    padding: 20px;
+    top: 13%;
+    left: 8%;
+  }
+  .property-logo {
+    font-size: 18px;
+  }
+  .property-logo b {
+    font-size: 18px;
+  }
+  .property-card h4 {
+    font-size: 39px;
+    margin: 24px 0;
+  }
+  .property-search {
+    font-size: 6px;
+  }
+  .property-chips > span {
+    font-size: 5px;
+  }
+  .price-tag {
+    font-size: 8px;
+  }
+  .artwork-caption {
+    font-size: 6px;
+    left: 16px;
+    bottom: 19px;
+    letter-spacing: 0.8px;
+  }
+  .view-project {
+    right: 14px;
+    bottom: 13px;
+    font-size: 10px;
+  }
+  .view-project b {
+    width: 28px;
+    height: 28px;
+  }
+  .commerce-art {
+    inset: 10% 8% 15%;
+  }
+  .commerce-nav {
+    padding: 15px;
+  }
+  .commerce-nav > b {
+    font-size: 23px;
+  }
+  .commerce-nav > span {
+    display: block;
+    font-size: 5px;
+  }
+  .commerce-head {
+    padding: 20px;
+  }
+  .commerce-head h4 {
+    font-size: 38px;
+  }
+  .commerce-product {
+    scale: 0.9;
+    top: 37%;
+    right: 3%;
+  }
+  .corporate-preview {
+    inset: 10% 10% 14%;
+  }
+  .corporate-preview h4 {
+    font-size: 54px;
+    margin: 28px 20px;
+  }
+  .corporate-nav {
+    padding: 16px 20px;
+  }
+  .corporate-sun {
+    height: 160px;
+    width: 160px;
+    right: -35px;
+  }
+  .corporate-sub {
+    left: 20px;
+    font-size: 5px;
+  }
+  .learning-art {
+    inset: 10% 9% 14%;
+  }
+  .learning-head {
+    padding: 20px;
+  }
+  .learning-head h4 {
+    font-size: 37px;
+  }
+  .learning-nav {
+    padding: 16px 20px;
+  }
+  .learning-nav b {
+    font-size: 15px;
+  }
+  .learning-nav > span {
+    font-size: 5px;
+  }
+  .learning-shapes {
+    scale: 0.8;
+    right: 7px;
+    bottom: 23px;
+  }
+  .learning-label {
+    left: 20px;
+  }
+  .builder-art {
+    inset: 13% 10% 17%;
+  }
+  .builder-tools {
+    width: 28px;
+    padding: 10px;
+    gap: 13px;
+  }
+  .builder-tools > b {
+    font-size: 20px;
+    margin-bottom: 10px;
+  }
+  .builder-tools > span {
+    font-size: 9px;
+  }
+  .builder-page {
+    padding: 22px 18px;
+  }
+  .builder-page > span {
+    font-size: 5px;
+  }
+  .builder-page h4 {
+    font-size: 33px;
+    margin-top: 18px;
+  }
+  .builder-blocks {
+    scale: 0.65;
+    right: 13px;
+    bottom: 15px;
+  }
+  .builder-float {
+    padding: 12px 17px;
+    right: -15px;
+    font-size: 24px;
+    bottom: -15px;
+  }
+  .builder-float > span {
+    font-size: 5px;
+  }
+  .gallery-note {
+    font-size: 12px;
+    margin-top: 35px;
+    padding-top: 22px;
+  }
+  .about-section {
+    padding-block: 60px 40px;
+  }
+  .about-intro {
+    grid-template-columns: 1fr;
+    gap: 5px;
+  }
+  .about-intro h2 {
+    font-size: clamp(46px, 12.5vw, 66px);
+    letter-spacing: -1.7px;
+    margin-block: 25px 15px;
+  }
+  .about-copy {
+    padding-top: 10px;
+  }
+  .about-copy > p {
+    font-size: 16px;
+  }
+  .about-copy .text-link {
+    margin-top: 0;
+  }
+  .journey {
+    display: block;
+    margin-top: 45px;
+    padding-top: 30px;
+  }
+  .journey-title > p {
+    font-size: 43px;
+    margin: 20px 0 30px;
+  }
+  .journey-title > p br {
+    display: none;
+  }
+  .drawn-flower {
+    display: none;
+  }
+  .experience summary {
+    grid-template-columns: 95px 1fr 18px;
+    gap: 15px;
+    padding: 25px 0;
+  }
+  .experience-date {
+    font-size: 9px;
+    letter-spacing: 0.3px;
+  }
+  .experience summary strong {
+    font-size: 32px;
+  }
+  .experience summary small {
+    font-size: 11px;
+    line-height: 1.7;
+    margin-top: 8px;
+  }
+  .experience > p {
+    margin: 0 0 25px;
+    font-size: 15px;
+    line-height: 1.8;
+  }
+  .education {
+    gap: 17px;
+  }
+  .education p > span {
+    font-size: 12px;
+  }
+  .education p > small {
+    font-size: 10px;
+  }
+  .palette-section {
+    padding-block: 60px;
+  }
+  .palette-heading {
+    display: block;
+  }
+  .palette-heading .small-label {
+    position: relative;
+    font-size: 9px;
+  }
+  .palette-heading h2 {
+    font-size: 75px;
+    letter-spacing: -2px;
+    margin-top: 25px;
+  }
+  .palette-heading > p {
+    font-size: 16px;
+    margin-top: 27px;
+  }
+  .toolkit {
+    grid-template-columns: 1fr;
+    gap: 25px;
+    margin-top: 35px;
+  }
+  .tool-group {
+    padding-top: 23px;
+    display: grid;
+    grid-template-columns: 45px 1fr;
+    gap: 0 22px;
+  }
+  .tool-group h3 {
+    margin: 0 0 13px;
+    font-size: 30px;
+  }
+  .tool-group p {
+    font-size: 14px;
+    margin: 0;
+    grid-column: 2;
+  }
+  .paint-swatch {
+    width: 40px;
+    height: 35px;
+    grid-row: 1/3;
+    margin-top: 5px;
+  }
+  .contact-section {
+    padding-block: 55px 35px;
+  }
+  .contact-top .small-label {
+    font-size: 8px;
+    letter-spacing: 0.8px;
+  }
+  .contact-top .location {
+    display: none;
+  }
+  .contact-section h2 {
+    font-size: clamp(61px, 16vw, 86px);
+    letter-spacing: -2.8px;
+    margin-block: 38px 30px;
+    line-height: 0.92;
+  }
+  .contact-main {
+    gap: 8px 20px;
+  }
+  .email {
+    font-size: clamp(16px, 4.7vw, 24px);
+    letter-spacing: -0.3px;
+  }
+  .copy-email {
+    font-size: 12px;
+    margin-top: 7px;
+  }
+  .contact-links {
+    gap: 12px 24px;
+    margin-top: 25px;
+    font-size: 13px;
+  }
+  .contact-links > a:nth-child(3) {
+    order: 4;
+    flex-basis: 100%;
+  }
+  .contact-signoff {
+    margin-top: 45px;
+    padding-top: 25px;
+  }
+  .contact-signoff .signature {
+    font-size: 31px;
+  }
+  .contact-signoff > p {
+    font-size: 6px;
+    letter-spacing: 1px;
+  }
+  .contact-sky {
+    height: 600px;
+    width: 600px;
+    right: -250px;
+    top: 20px;
+  }
+  .footer {
+    font-size: 9px;
+    padding-block: 23px;
+    gap: 20px;
+  }
+  .footer > a > span {
+    margin-left: 6px;
+  }
+  .project-dialog {
+    padding: 38px 25px;
+  }
+  .project-dialog h2 {
+    font-size: 45px;
+    margin-top: 20px;
+  }
+  .project-dialog p,
+  .project-dialog li {
+    font-size: 15px;
+  }
+  .dialog-close {
+    right: 7px;
+    top: 5px;
+  }
+  .motion-off .story-content {
+    padding-top: 100px;
+  }
+  .motion-off .story-panel {
+    padding: 45px 7%;
+  }
+  .motion-off .story-panel h1 {
+    font-size: 100px;
+    letter-spacing: -4px;
+  }
+  .motion-off .story-panel h2 {
+    font-size: 55px;
+    letter-spacing: -1.5px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *:before,
+  *:after {
+    animation: none !important;
+    transition: none !important;
+  }
+  .js-ready .reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.story-stage[data-chapter='1'] .scene-vignette {
+  background: linear-gradient(-90deg, #0b1430db, transparent 70%);
+}
+
+.title-line {
+  display: block;
+  white-space: nowrap;
+}
+.story-panel h1 > em {
+  display: block;
+}
+@media (min-width: 601px) and (max-width: 900px) {
+  .story-panel h1 {
+    font-size: 11.5vw;
+  }
+}
+@media (max-width: 600px) {
+  .story-panel h1 {
+    font-size: 21vw;
+  }
+  .story-panel {
+    width: 86%;
+  }
+  .story-stage {
+    overflow: clip;
+  }
+}
+.about-section {
+  overflow: clip;
+}
+.asterisk {
+  font-variant-emoji: text;
+}
