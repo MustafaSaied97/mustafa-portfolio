@@ -353,7 +353,8 @@ try {
     },
     { signal },
   );
-} catch {
+} catch (error) {
+  console.error('Brain scene could not initialize:', error);
   renderer?.dispose();
   document.documentElement.classList.remove('neural-ready');
 }
