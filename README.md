@@ -2,6 +2,8 @@
 
 Personal portfolio with a scroll-driven 3D brain, internal neural signals, selected projects, and professional experience.
 
+**Live website:** [mustafa-portfolio-99.vercel.app](https://mustafa-portfolio-99.vercel.app/)
+
 ## Development
 
 Requires Node.js 22.18 or newer.
@@ -20,15 +22,20 @@ npm run build
 
 Next.js exports the site into `out/`. The build also bundles the Three.js scene from `features/neural/brain.js`; the model and license notice are in `public/assets/models/`.
 
-## GitHub Pages
+## Deployment
 
-`.github/workflows/pages.yml` validates pull requests and builds and deploys pushes to `main`. In repository Settings → Pages, set Source to **GitHub Actions**. Deployment uses the built-in GitHub token, with Pages and OIDC permissions confined to the deployment job.
+The live portfolio is hosted on **Vercel**:
 
-The workflow sets `NEXT_PUBLIC_BASE_PATH=/mustafa-portfolio` for the project URL:
+[https://mustafa-portfolio-99.vercel.app/](https://mustafa-portfolio-99.vercel.app/)
 
-https://MustafaSaied97.github.io/mustafa-portfolio/
+The GitHub repository is the source for deployment. Connect `MustafaSaied97/mustafa-portfolio` in Vercel and use `main` as the production branch to automatically deploy updates.
 
-For a domain hosted at its root, leave `NEXT_PUBLIC_BASE_PATH` empty. Keep the export’s trailing slash so relative model and document URLs resolve correctly.
+- Framework preset: **Next.js**
+- Build command: `npm run build`
+- Leave `NEXT_PUBLIC_BASE_PATH` unset for the Vercel domain.
+- Keep the export’s trailing slash so relative model and document URLs resolve correctly.
+
+The GitHub Pages workflow remains available as an optional alternative; it is separate from Vercel deployment.
 
 ## Source layout
 
