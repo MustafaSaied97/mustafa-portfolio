@@ -2,8 +2,6 @@
 
 Personal portfolio with a scroll-driven 3D brain, internal neural signals, selected projects, and professional experience.
 
-**Live website:** [mustafa-portfolio-99.vercel.app](https://mustafa-portfolio-99.vercel.app/)
-
 ## Development
 
 Requires Node.js 22.18 or newer.
@@ -24,9 +22,7 @@ Next.js exports the site into `out/`. The build also bundles the Three.js scene 
 
 ## Deployment
 
-The live portfolio is hosted on **Vercel**:
-
-[https://mustafa-portfolio-99.vercel.app/](https://mustafa-portfolio-99.vercel.app/)
+The portfolio is hosted on **Vercel**.
 
 The GitHub repository is the source for deployment. Connect `MustafaSaied97/mustafa-portfolio` in Vercel and use `main` as the production branch to automatically deploy updates.
 
