@@ -1,8 +1,8 @@
-# Mustafa Saied — The Creative Engineer
+# Mustafa Saied — Software Engineer
 
-A personal portfolio built with Next.js, React, TypeScript and Three.js. Scroll-driven storytelling introduces the work; project galleries present enterprise, commerce and learning platforms.
+Personal portfolio with a scroll-driven 3D brain, internal neural signals, selected projects, and professional experience.
 
-## Quick start
+## Development
 
 Requires Node.js 22.18 or newer.
 
@@ -11,36 +11,31 @@ npm ci
 npm run dev
 ```
 
-Open http://localhost:3000.
-
-## Commands
+## Validation and production build
 
 ```sh
-npm run check        # TypeScript, domain tests and formatting
-npm run build        # Production static export
-npm run format       # Format source files
+npm run check
+npm run build
 ```
 
-## Project structure
+Next.js exports the site into `out/`. The build also bundles the Three.js scene from `features/neural/brain.js`; the model and license notice are in `public/assets/models/`.
 
-| Directory            | Responsibility                                             |
-| -------------------- | ---------------------------------------------------------- |
-| `app/`               | Routes, metadata and root layout                           |
-| `components/`        | Navigation, narrative sections and UI controls             |
-| `features/projects/` | Project content, filters, dialogs and galleries            |
-| `features/motion/`   | Scroll controller, motion preferences and WebGL scene      |
-| `styles/`            | Design foundations, sections and responsive presentation   |
-| `public/assets/`     | Fonts, screenshots and résumé                              |
-| `tests/`             | Project filtering, gallery navigation and asset validation |
+## GitHub Pages
 
-See [architecture](docs/architecture.md) for boundaries, rendering and resource lifetime.
+`.github/workflows/pages.yml` validates pull requests and builds and deploys pushes to `main`. In repository Settings → Pages, set Source to **GitHub Actions**. Deployment uses the built-in GitHub token, with Pages and OIDC permissions confined to the deployment job.
 
-## Editing content
+The workflow sets `NEXT_PUBLIC_BASE_PATH=/mustafa-portfolio` for the project URL:
 
-Project descriptions, contribution lists, technologies and screenshots live in `features/projects/data.ts`. Profile and career content live in `components/sections/`. Motion and gallery controls are keyboard accessible. Reduced-motion preferences are respected.
+https://MustafaSaied97.github.io/mustafa-portfolio/
 
-ERP screenshots contain fictional demonstration records and avatars. Cezma and YouLearnt images are supplied website captures. Portfolio content and branding belong to Mustafa Saied; third-party marks remain with their owners.
+For a domain hosted at its root, leave `NEXT_PUBLIC_BASE_PATH` empty. Keep the export’s trailing slash so relative model and document URLs resolve correctly.
 
-## Deployment
+## Source layout
 
-`npm run build` generates `out/`. Upload that directory to a static host, or import the repository into Vercel. This portfolio has no backend, database or required secrets.
+- `app/`: Next.js entry points and metadata.
+- `components/portfolio/`: the current portfolio markup.
+- `features/neural/`: anatomical brain rendering and contained signal paths.
+- `public/portfolio.js`: story, motion, navigation, and project-dialog interactions.
+- `public/portfolio.css`: current visual theme and responsive layout.
+
+Earlier artistic-version components remain in the repository for reference and are not loaded by the current page.

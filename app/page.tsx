@@ -1,31 +1,18 @@
-import { SiteHeader } from '../components/layout/SiteHeader';
-import { StorySection } from '../components/sections/StorySection';
-import { ManifestoSection } from '../components/sections/ManifestoSection';
-import { AboutSection } from '../components/sections/AboutSection';
-import { PaletteSection } from '../components/sections/PaletteSection';
-import { ContactSection } from '../components/sections/ContactSection';
-import { Footer } from '../components/sections/Footer';
-import { ProjectsSection } from '../features/projects/ProjectsSection';
-import { MotionRuntime } from '../features/motion/MotionRuntime';
+import Script from 'next/script';
+import { PortfolioContent } from '../components/portfolio/PortfolioContent';
+
+const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? '';
+
 export default function PortfolioPage() {
   return (
     <>
-      <a className="skip-link" href="#work">
-        Skip to selected work
-      </a>
-      <div className="reading-progress" aria-hidden="true" />
-      <div className="grain" aria-hidden="true" />
-      <SiteHeader />
-      <main>
-        <StorySection />
-        <ManifestoSection />
-        <ProjectsSection />
-        <AboutSection />
-        <PaletteSection />
-        <ContactSection />
-      </main>
-      <Footer />
-      <MotionRuntime />
+      <PortfolioContent />
+      <Script src={`${basePath}/portfolio.js`} strategy="afterInteractive" />
+      <Script
+        src={`${basePath}/neural-brain.js`}
+        type="module"
+        strategy="afterInteractive"
+      />
     </>
   );
 }

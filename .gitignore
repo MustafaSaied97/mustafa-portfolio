@@ -5,3 +5,5 @@ out/
 .env*
 !.env.example
 .sites-*
+
+public/neural-brain.js
