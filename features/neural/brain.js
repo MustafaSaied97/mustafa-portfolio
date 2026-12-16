@@ -49,8 +49,18 @@ try {
   const { GLTFLoader } = await import('three/addons/loaders/GLTFLoader.js');
   const { MeshBVH, acceleratedRaycast } = await import('three-mesh-bvh');
   const model = await new GLTFLoader().loadAsync(
-    'assets/models/human-brain.glb',
+    new URL('assets/models/brain-geometry-v2.glb', document.baseURI).href,
   );
+  const normalMap = await new THREE.TextureLoader()
+    .loadAsync(new URL('assets/models/brain-normal.jpg', document.baseURI).href)
+    .catch((error) => {
+      console.warn(
+        'Brain texture unavailable; rendering geometry without it.',
+        error,
+      );
+      return null;
+    });
+  if (normalMap) normalMap.flipY = false;
   model.scene.updateMatrixWorld(true);
   const meshes = [];
   model.scene.traverse((object) => {
@@ -69,7 +79,7 @@ try {
     geometry.boundsTree = new MeshBVH(geometry);
     const material = new THREE.MeshPhysicalMaterial({
       color: 0x466b36,
-      normalMap: source.material.normalMap,
+      normalMap,
       normalScale: new THREE.Vector2(0.8, 0.8),
       emissive: 0x233d13,
       emissiveIntensity: 0.25,
@@ -340,6 +350,7 @@ try {
     });
     geometries.forEach((item) => item.dispose());
     materials.forEach((item) => item.dispose());
+    normalMap?.dispose();
     dot.dispose();
     renderer.dispose();
   };
